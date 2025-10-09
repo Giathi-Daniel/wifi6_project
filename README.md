@@ -58,3 +58,4 @@ You can run simulations via the OMNeT++ IDE or command line:
 - Modify `.ini` files to experiment with different Wi-Fi 6 features and network setups.
 - Use the provided Python scripts for result analysis and plotting.
 - Refer to `README_WiFi6_Config.md` for more parameter usage details.
+
