@@ -1,4 +1,4 @@
-# WiFi6 Project - COMP714 OMNeT++ Assignment
+# WiFi6 Project - COMP714 OMNeT++ 
 
 This project simulates Wi-Fi 6 (802.11ax) network scenarios using OMNeT++ and the INET Framework. It includes configurable parameters for advanced Wi-Fi 6 features and supports multiple network topologies.
 
@@ -58,4 +58,5 @@ You can run simulations via the OMNeT++ IDE or command line:
 - Modify `.ini` files to experiment with different Wi-Fi 6 features and network setups.
 - Use the provided Python scripts for result analysis and plotting.
 - Refer to `README_WiFi6_Config.md` for more parameter usage details.
+
 
